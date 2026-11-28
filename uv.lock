@@ -100,7 +100,7 @@ wheels = [
 
 [[package]]
 name = "edgartools"
-version = "6.3.0"
+version = "6.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyascii" },
@@ -122,14 +122,14 @@ dependencies = [
     { name = "tqdm" },
     { name = "truststore" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/16/9a/508403abe9c6ecceb76f173cdbfe0cd857c8be25fad514d3154c2c66a1bd/edgartools-6.3.0.tar.gz", hash = "sha256:b9ee5d4d8969b1ccf91c7e5e7c73432ac9c75493174a8d95ec08ed5931831bbe", size = 3711294, upload-time = "2026-11-17T22:33:58.949Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/28/07/bf9db634cbbf7bb4a044b6a0fe016ee2d0a1302cea748c0b870ff3372447/edgartools-6.4.0.tar.gz", hash = "sha256:941dc7c0171224829aed3f93b101f77197feaa8d45ca51ffe371391c8c36106f", size = 3724705, upload-time = "2026-11-24T17:04:18.481Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/54/c6/8704148bf6b0b224d61ca6afdba14b39794099252ef4ebb5b84b0f82e560/edgartools-6.3.0-py3-none-any.whl", hash = "sha256:e2efa44ab94820bbe44fcab5345fe96e71001617cc7f250d4a528ce440055ed5", size = 3990298, upload-time = "2026-11-17T22:33:57.072Z" },
+    { url = "https://files.pythonhosted.org/packages/a3/59/d8fa24ab0e951fcbd8874dadfbe45014f0ce7460de01da541fdd2f99cf94/edgartools-6.4.0-py3-none-any.whl", hash = "sha256:7c082fea4915d340f31ae690ea94bad508a4a071e9651024093837543fb50649", size = 4004353, upload-time = "2026-11-24T17:04:16.457Z" },
 ]
 
 [[package]]
 name = "fastapi"
-version = "0.163.2"
+version = "0.165.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
@@ -140,9 +140,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "typing-inspection" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bf/2f/d173f9bf5aba1285067ff47fd06b7e35bb922e3a1e52588fb7b31319d4ad/fastapi-0.163.2.tar.gz", hash = "sha256:e605c4c9b94be78b43aa8239a62ccf7b6684346cdc9e053633feab0ab21b87c7", size = 547696, upload-time = "2026-11-17T18:29:03.57Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/27/f9/e7820ef181026fea100bde02d811445bf8e883362d7092b6928767147056/fastapi-0.165.0.tar.gz", hash = "sha256:dd94d4128319c1e1d50535ab023ab698f850a4d2822f0e181747b46f4ff3c0ab", size = 557984, upload-time = "2026-11-18T19:15:37.076Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/58/ef/bf79bc47e914dfabc56657bb6a2d33340b1faa5a514b0b92e842aa088d1e/fastapi-0.163.2-py3-none-any.whl", hash = "sha256:825a8fdd18d7bfcb1b86735e9805c59b7400d55c4060d3df5331b62ae452f004", size = 154717, upload-time = "2026-11-17T18:29:02.025Z" },
+    { url = "https://files.pythonhosted.org/packages/c4/c1/3b74c030262a1b38b1fee180f80b4007bbc11c9ac12028cb18c7bcecaec9/fastapi-0.165.0-py3-none-any.whl", hash = "sha256:896f48462042bb4f162147eb8fac7e858753dc1f486765709baf105d70e4fc5b", size = 159475, upload-time = "2026-11-18T19:15:35.345Z" },
 ]
 
 [[package]]
@@ -1127,7 +1127,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "apscheduler", specifier = ">=3.10,<4" },
-    { name = "edgartools", specifier = "==6.3.0" },
+    { name = "edgartools", specifier = "==6.4.0" },
     { name = "fastapi", specifier = ">=0.162.7" },
     { name = "httpx", specifier = ">=0.28.1" },
     { name = "pandas", specifier = ">=3.1.1" },
